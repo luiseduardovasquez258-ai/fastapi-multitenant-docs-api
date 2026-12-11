@@ -14,6 +14,7 @@ API REST multiempresa construida en **Python, FastAPI y SQLAlchemy 2.0** para ge
 
 ```text
 .
+├── .github/workflows/ci.yml   # Integración continua con pytest
 ├── app/
 │   ├── config.py              # Configuración por variables de entorno
 │   ├── database.py            # Motor SQLAlchemy y sesiones
